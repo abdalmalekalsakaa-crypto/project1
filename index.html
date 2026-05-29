@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Landing Page</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">WE School</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#products-section">Departments</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>
+                </ul>
+                <button id="darkToggle" class="btn btn-outline-dark ms-3">🌙</button>
+            </div>
+        </div>
+    </nav>
+    <!-- Main Content -->
+    <div class="hero vh-100 p-5">
+        <div class="container m-5 p-2">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h1 class="display-4">WE Applied Schools</h1>
+                    <p class="lead">
+                        WE Advanced Applied Schools offer a unique educational model combining advanced academic
+                        knowledge with practical application, preparing specialized technicians in the field of
+                        networking and engineering, with accredited certificates and promising future opportunities in
+                        the local services market.
+                    </p>
+                    <a href="#" class="btn btn-primary btn-lg">Log in</a>
+                    <a href="#" class="btn btn-danger btn-lg">Read more</a>
+                </div>
+                <div class="col-md-6 d-flex justify-content-end">
+                    <img src="./we.jpg" class="img-fluid rounded main-img h-75 w-75" alt="Hero Image">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Programming Fields-->
+    <div class="container">
+        <div class="text-center">
+            <h2>Programming Fields</h2>
+            <p>Explore our wide range of programming fields</p>
+        </div>
+        <div class="row text-center justify-content-between mb-5">
+            <div class="card col-3">
+                <img src="https://img.freepik.com/free-photo/website-development-links-seo-webinar-cyberspace-concept_53876-120953.jpg?semt=ais_hybrid&w=740&q=80"
+                    class="img-fluid" alt="...">
+                <div class="card-body">
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                        card’s content.</p>
+                </div>
+            </div>
+            <div class="card col-3">
+                <img src="https://img.freepik.com/free-photo/website-development-links-seo-webinar-cyberspace-concept_53876-120953.jpg?semt=ais_hybrid&w=740&q=80"
+                    class="img-fluid" alt="...">
+                <div class="card-body">
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                        card’s content.</p>
+                </div>
+            </div>
+            <div class="card col-3">
+                <img src="https://img.freepik.com/free-photo/website-development-links-seo-webinar-cyberspace-concept_53876-120953.jpg?semt=ais_hybrid&w=740&q=80"
+                    class="img-fluid" alt="...">
+                <div class="card-body">
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                        card’s content.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--Contact Form-->
+    <div class="text-center">
+        <h2>Contact Form</h2>
+        <p>Fill out the form below to get in touch with us</p>
+    </div>
+    <div class="row m-5">
+
+        <div class="col-6">
+            <form id="contactForm" class="bg-light w-75 h-100 mx-auto  p-4 border rounded">
+                <div class="mb-3">
+                    <input type="text" id="name" class="form-control" placeholder="full name">
+                    <small class="text-danger" id="nameError"></small>
+                </div>
+                <div class="mb-3">
+                    <input type="email" id="email" class="form-control" placeholder="email">
+                    <small class="text-danger" id="emailError"></small>
+                </div>
+                <div>
+                    <textarea placeholder="Message" id="message" class="form-control"></textarea>
+                    <small class="text-danger" id="messageError"></small>
+                </div>
+                <div class="text-center">
+                    <button type="submit" class="btn btn-dark mt-3">Submit</button>
+                </div>
+            </form>
+        </div>
+        <div class="col-6">
+            <div class="bg-light w-75 h-100 mx-auto p-4 border rounded">
+                <h4>Why Choose Programming?</h4>
+                <ul class="list-group">
+                    <li class="list-group-item">High Demand: Programmers are in high demand across various industries.
+                    </li>
+                    <li class="list-group-item">Lucrative Salaries: Programming jobs often come with competitive
+                        salaries and benefits.</li>
+                    <li class="list-group-item">Problem-Solving Skills: Programming enhances your problem-solving and
+                        logical thinking abilities.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+        <!-- FOOTER -->
+        <footer class="text-center p-3 bg-dark text-light">
+            © <span id="year"></span> Zoon. All rights reserved.
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+        <script src="main.js"></script>
+</body>
+
+</html>
